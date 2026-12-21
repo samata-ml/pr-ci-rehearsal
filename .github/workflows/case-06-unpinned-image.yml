@@ -1,0 +1,17 @@
+name: case-06-unpinned-image
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  container:
+    name: container
+    runs-on: ubuntu-24.04
+    permissions: {}
+    container:
+      image: ubuntu:24.04
+    steps:
+      - name: Run in a container chosen by tag
+        run: echo ok
