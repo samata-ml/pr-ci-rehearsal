@@ -1,0 +1,15 @@
+name: case-02-template-injection
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  echo-title:
+    name: echo-title
+    runs-on: ubuntu-24.04
+    permissions: {}
+    steps:
+      - name: Echo a contributor-controlled value
+        run: echo "${{ github.event.pull_request.title }} from ${{ github.head_ref }}"
